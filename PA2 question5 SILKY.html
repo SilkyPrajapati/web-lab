@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Spotlight</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 50px 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 240px;
+            padding: 25px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .profile-icon {
+            width: 85px;
+            height: 85px;
+            background-color: #243b55;
+            color: white;
+            border-radius: 50%;
+            margin: 0 auto 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .card h2 {
+            font-size: 21px;
+            color: #243b55;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            font-size: 14px;
+            margin: 8px 0;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 10px 20px;
+            background-color: #243b55;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #4776a8;
+        }
+
+        .status {
+            margin-top: 12px;
+            color: green;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Spotlight</h1>
+        
+    </header>
+
+    <div class="container">
+
+        <!-- Student 1 -->
+        <div class="card">
+            <div class="profile-icon">AS</div>
+            <h2>Ananya Singh</h2>
+            <p><b>Branch:</b> Computer Science</p>
+            <p><b>Roll No:</b> 24CS1044</p>
+            <a href="#" class="btn">View Profile</a>
+            <div class="status">student.active</div>
+        </div>
+
+        <!-- Student 2 -->
+        <div class="card">
+            <div class="profile-icon">AS</div>
+            <h2>Aanya Singh</h2>
+            <p><b>Branch:</b> CSE AIML</p>
+            <p><b>Roll No:</b> 24CS1021</p>
+            <a href="#" class="btn">View Profile</a>
+            <div class="status">student.active</div>
+        </div>
+
+        <!-- Student 3 -->
+        <div class="card">
+            <div class="profile-icon">RK</div>
+            <h2>Rohan Kumar</h2>
+            <p><b>Branch:</b> Information Tech</p>
+            <p><b>Roll No:</b> 24IT1008</p>
+            <a href="#" class="btn">View Profile</a>
+            <div class="status">student.active</div>
+        </div>
+
+        <!-- Student 4 -->
+        <div class="card">
+            <div class="profile-icon">PM</div>
+            <h2>Priya Mehta</h2>
+            <p><b>Branch:</b> Data Science</p>
+            <p><b>Roll No:</b> 24DS1014</p>
+            <a href="#" class="btn">View Profile</a>
+            <div class="status">student.active</div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><b>Name:</b> Silky Prajapati</p>
+        <p><b>Admission No:</b> 2026B15310263</p>
+        
+    </footer>
+
+</body>
+</html>
